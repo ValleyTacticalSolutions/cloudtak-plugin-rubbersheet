@@ -1,6 +1,6 @@
 {
   "name": "cloudtak-plugin-rubber-sheet",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "module",
   "description": "CloudTAK plugin \u2014 rubber-sheet an image or PDF over the map and export KMZ, GeoTIFF, or GeoPDF",
   "license": "AGPL-3.0-or-later",
